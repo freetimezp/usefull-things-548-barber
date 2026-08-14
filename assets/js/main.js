@@ -1,0 +1,15 @@
+let menuBtn = document.getElementById("menuBtn");
+let sideNav = document.getElementById("sideNav");
+let menu = document.getElementById("menu");
+
+sideNav.style.right = "-250px";
+
+menuBtn.addEventListener("click", function () {
+    if (sideNav.style.right == "-250px") {
+        sideNav.style.right = "0";
+        menu.src = "./assets/images/close.png";
+    } else {
+        sideNav.style.right = "-250px";
+        menu.src = "./assets/images/menu.png";
+    }
+});
